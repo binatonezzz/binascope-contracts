@@ -1,0 +1,28 @@
+{
+  "network": "testnet",
+  "network_passphrase": "Test SDF Network ; September 2015",
+  "rpc_url": "https://soroban-testnet.stellar.org",
+  "explorer_base_url": "https://stellar.expert/explorer/testnet",
+  "deployed_at": "2026-12-08T13:20:11Z",
+  "deployer": "GDGIIEQCZATDSWZZTXVXH2OPZKRX4B4VG7LZK6NEGAW5VUSPJTG5I6ZS",
+  "demo_holder": "GABJYRLUCSF247Y7J7QHDT7JTUC7VJD2BMGMD5BP26JHMDM7W4KSCJOY",
+  "token_code": "SST",
+  "contracts": {
+    "registry": {
+      "contract_id": "CBLDZCP2KRL5HZCFTK3SLZBEP7DBY7WRG6VXJFVTKQKNFA3CFG7U63LQ",
+      "wasm_hash": "271ccc2b7a0e8129e8f22509aee128f7d71e04ff44501c0880f7752eefc2cbbb"
+    },
+    "counter": {
+      "contract_id": "CC44KTUVSOBTO24OXDAHLYAWLFIXBRQZVWYEG4FMBWPUZ3M55BJ2XASJ",
+      "wasm_hash": "d3fbd1a72074b04ea04c6a3cb59d36cf92c90636bf27d8c6bae2f0751026d28b",
+      "entry_id": 0
+    },
+    "token_events": {
+      "contract_id": "CAXHLLPH6NUGJ2GZCUYRHJT32TJX6MXK32V6T3NCFZ3B3ZWUQSCFQQIZ",
+      "wasm_hash": "214df414a3a4f646d1c1add6a9e8f61fb4ffaea9d97fc4cbcf55e27931c4fa03",
+      "admin": "GDGIIEQCZATDSWZZTXVXH2OPZKRX4B4VG7LZK6NEGAW5VUSPJTG5I6ZS",
+      "token_contract_id": "CAVK3LOCQBQPUHOEQQLWWDIOPWEEAET53VBXEICEVDP3UUNHCEA5SL43",
+      "entry_id": 1
+    }
+  }
+}
